@@ -4,7 +4,7 @@ import { getToken } from 'next-auth/jwt'
 import { i18nConfig } from '../i18nConfig'
 
 // Add paths that don't require authentication
-const publicPaths = ['/login']
+const publicPaths = ['/login', '/user-profile']
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
